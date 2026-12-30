@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("DECRYPTED MESSAGE:\n\n");
+
+    printf("A good glass in the bishop's hostel in the devil's ");
+    printf("seat, twenty-one degrees and thirteen minutes ");
+    printf("northeast and by north, main branch seventh limb ");
+    printf("east side, shoot from the left eye of the death's-head, ");
+    printf("a bee line from the tree through the shot fifty feet out.\n");
+
+    return 0;
+}
